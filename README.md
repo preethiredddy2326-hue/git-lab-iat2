@@ -1,1 +1,5 @@
-# git-lab-iat2
+<<<<<<< HEAD
+Change from branch-b
+=======
+Change from branch-a
+>>>>>>> branch-a
